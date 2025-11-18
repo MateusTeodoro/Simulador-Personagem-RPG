@@ -1,0 +1,15 @@
+com\mycompany\prjrpg_bd\bo\ClasseBO.class
+com\mycompany\prjrpg_bd\bo\PersonagemBO.class
+com\mycompany\prjrpg_bd\dao\ClasseDAO.class
+com\mycompany\prjrpg_bd\PrjRPG_BD.class
+com\mycompany\prjrpg_bd\models\Habilidade.class
+com\mycompany\prjrpg_bd\dao\PersonagemDAO.class
+com\mycompany\prjrpg_bd\menus\MenuClasse.class
+com\mycompany\prjrpg_bd\dao\HabilidadeDAO.class
+com\mycompany\prjrpg_bd\menus\MenuPersonagem.class
+com\mycompany\prjrpg_bd\models\Classe.class
+com\mycompany\prjrpg_bd\menus\MenuPrincipal.class
+com\mycompany\prjrpg_bd\models\Personagem.class
+com\mycompany\prjrpg_bd\util\Conexao.class
+com\mycompany\prjrpg_bd\menus\MenuHabilidade.class
+com\mycompany\prjrpg_bd\bo\HabilidadeBO.class
